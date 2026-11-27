@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper-bg: #F6F3EB;
+  --paper-warm: #EFEAE0;
+  --cobalt: #0B3C9B;
+  --iron-dark: #1E2127;
+  --iron-brass: #C59A44;
+}
+
+/* Subtle organic paper texture */
+body {
+  background-color: var(--paper-bg);
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(197, 154, 68, 0.03) 0%, transparent 60%),
+    radial-gradient(circle at 10% 20%, rgba(11, 60, 155, 0.02) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(30, 33, 39, 0.03) 0%, transparent 50%);
+  color: var(--iron-dark);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Letterpress Inked Stamp Effect */
+.letterpress-ink {
+  color: var(--cobalt);
+  text-shadow: 
+    0.5px 0.5px 0px rgba(7, 38, 110, 0.4),
+    -0.5px -0.5px 0px rgba(255, 255, 255, 0.6);
+  letter-spacing: -0.02em;
+}
+
+.letterpress-emboss {
+  text-shadow: 
+    0px 1px 1px rgba(255, 255, 255, 0.8),
+    0px -1px 1px rgba(0, 0, 0, 0.15);
+}
+
+.letterpress-deboss {
+  text-shadow: 
+    0px -1px 1px rgba(0, 0, 0, 0.2),
+    0px 1px 1px rgba(255, 255, 255, 0.7);
+}
+
+/* Custom Paper Border Styles */
+.border-paper-double {
+  border: 3px double #DED7C2;
+}
+
+.border-iron-filigree {
+  border: 1px solid #C59A44;
+  box-shadow: inset 0 0 0 2px rgba(30, 33, 39, 0.1);
+}
+
+/* Custom Scrollbar for Vintage Editorial Theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFEAE0;
+  border-left: 1px solid #DED7C2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C59A44;
+  border-radius: 2px;
+  border: 2px solid #EFEAE0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0B3C9B;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
