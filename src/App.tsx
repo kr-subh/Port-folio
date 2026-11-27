@@ -174,7 +174,7 @@ export const App: React.FC = () => {
         {/* Full Skills Specimen Grid */}
         <SkillsSection />
 
-        {/* About Section: Saif Ullah Jafri */}
+        {/* About Section: Subhash Kumar */}
         <AboutSection />
 
         {/* Open Source Contributions: Silex & Budibase */}

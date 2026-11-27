@@ -92,7 +92,7 @@ async function run() {
       const startBtn = Array.from(document.querySelectorAll('button')).find(b => b.innerText.toLowerCase().includes('start the press'));
       const devRole = document.body.innerText.includes('Full-Stack Developer');
       return {
-        hasH1: Boolean(h1 && h1.includes('Saif Ullah')),
+        hasH1: Boolean(h1 && h1.includes('Subhash')),
         h1Text: h1,
         hasRole: devRole,
         hasStartBtn: Boolean(startBtn),
@@ -318,7 +318,7 @@ async function run() {
     expression: `(() => {
       return {
         scrollY: window.scrollY,
-        heroVisible: document.querySelector('h1')?.innerText.includes('Saif Ullah')
+        heroVisible: document.querySelector('h1')?.innerText.includes('Subhash')
       };
     })()`,
     returnByValue: true

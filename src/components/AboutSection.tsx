@@ -14,7 +14,7 @@ export const AboutSection: React.FC = () => {
             <span>Architectural Philosophy</span>
           </div>
           <h2 className="font-serif font-black text-3xl sm:text-4xl lg:text-5xl text-iron tracking-tight mb-4">
-            About Saif Ullah Jafri
+            About Subhash Kumar
           </h2>
           <p className="font-serif italic text-lg sm:text-xl text-iron-light leading-relaxed">
             “Crafting software with the precision, permanence, and physical heft of vintage letterpress.”
@@ -26,7 +26,7 @@ export const AboutSection: React.FC = () => {
           {/* Left Column: Monogram & Core Stats */}
           <div className="lg:col-span-5 bg-paper-light p-8 rounded-lg border-paper-double shadow-press">
             <div className="w-20 h-20 rounded-lg bg-iron flex items-center justify-center text-paper-light font-display font-black text-3xl border-2 border-iron-brass shadow-md mb-6">
-              SJ
+              SK
             </div>
 
             <h3 className="font-serif font-black text-2xl text-iron mb-1">

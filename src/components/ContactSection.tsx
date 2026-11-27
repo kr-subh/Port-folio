@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { BIO } from '../data/bio';
-import { Send, Mail, MapPin, CheckCircle, Copy } from 'lucide-react';
+import { Send, Mail, MapPin, CheckCircle, Copy, Phone } from 'lucide-react';
 import { letterpressAudio } from '../utils/audio';
 
 // Custom inline SVG icons for GitHub & LinkedIn for zero-dependency reliability
@@ -20,15 +20,23 @@ const LinkedInIcon: React.FC<{ className?: string }> = ({ className = 'w-4 h-4' 
 );
 
 export const ContactSection: React.FC = () => {
-  const [copied, setCopied] = useState<boolean>(false);
+  const [copiedEmail, setCopiedEmail] = useState<boolean>(false);
+  const [copiedPhone, setCopiedPhone] = useState<boolean>(false);
   const [sentMessage, setSentMessage] = useState<boolean>(false);
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(BIO.email);
-    setCopied(true);
+    setCopiedEmail(true);
     letterpressAudio.playMechanicalClick();
-    setTimeout(() => setCopied(false), 2500);
+    setTimeout(() => setCopiedEmail(false), 2500);
+  };
+
+  const handleCopyPhone = () => {
+    navigator.clipboard.writeText(BIO.phone.replace(/[^0-9]/g, ''));
+    setCopiedPhone(true);
+    letterpressAudio.playMechanicalClick();
+    setTimeout(() => setCopiedPhone(false), 2500);
   };
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -51,7 +59,7 @@ export const ContactSection: React.FC = () => {
               Telegram Dispatch Office
             </span>
             <h2 className="font-serif font-black text-3xl sm:text-4xl text-iron mt-4 mb-2">
-              Dispatch a Message to Saif Ullah Jafri
+              Dispatch a Message to Subhash Kumar
             </h2>
             <p className="font-serif italic text-iron-light text-base sm:text-lg">
               Open for full-time full-stack engineering roles, high-concurrency systems design, and open-source collaborations.
@@ -65,6 +73,7 @@ export const ContactSection: React.FC = () => {
                 Direct Telegraph Channels
               </div>
 
+              {/* Email */}
               <div className="flex items-start gap-3 text-sm">
                 <Mail className="w-4 h-4 text-cobalt shrink-0 mt-0.5" />
                 <div>
@@ -75,11 +84,46 @@ export const ContactSection: React.FC = () => {
                     className="mt-1 text-xs font-mono text-cobalt flex items-center gap-1 hover:underline"
                   >
                     <Copy className="w-3 h-3" />
-                    <span>{copied ? 'Copied to Clipboard!' : 'Copy Address'}</span>
+                    <span>{copiedEmail ? 'Copied Email!' : 'Copy Address'}</span>
                   </button>
                 </div>
               </div>
 
+              {/* Phone / WhatsApp */}
+              <div className="flex items-start gap-3 text-sm pt-3 border-t border-paper-border">
+                <Phone className="w-4 h-4 text-cobalt shrink-0 mt-0.5" />
+                <div>
+                  <div className="text-[10px] font-mono text-iron-light uppercase">Direct Contact</div>
+                  <div className="font-mono font-bold text-iron">{BIO.phone}</div>
+                  <div className="flex items-center gap-2 mt-1">
+                    <a
+                      href={`tel:${BIO.phone.replace(/[^0-9+]/g, '')}`}
+                      className="text-xs font-mono text-cobalt hover:underline"
+                    >
+                      Call
+                    </a>
+                    <span className="text-iron-light text-xs">•</span>
+                    <a
+                      href={`https://wa.me/${BIO.phone.replace(/[^0-9]/g, '')}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs font-mono text-emerald-700 hover:underline"
+                    >
+                      WhatsApp
+                    </a>
+                    <span className="text-iron-light text-xs">•</span>
+                    <button
+                      onClick={handleCopyPhone}
+                      className="text-xs font-mono text-iron-light hover:text-iron flex items-center gap-0.5"
+                    >
+                      <Copy className="w-2.5 h-2.5" />
+                      <span>{copiedPhone ? 'Copied' : 'Copy'}</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Location */}
               <div className="flex items-start gap-3 text-sm pt-3 border-t border-paper-border">
                 <MapPin className="w-4 h-4 text-cobalt shrink-0 mt-0.5" />
                 <div>
@@ -88,6 +132,7 @@ export const ContactSection: React.FC = () => {
                 </div>
               </div>
 
+              {/* Social Channels */}
               <div className="pt-4 border-t border-paper-border flex gap-2">
                 <a
                   href={BIO.github}
@@ -121,7 +166,7 @@ export const ContactSection: React.FC = () => {
                     Dispatch Imprinted & Transmitted!
                   </h3>
                   <p className="font-mono text-xs text-emerald-800">
-                    Thank you for reaching out. Saif Ullah Jafri will review your message shortly.
+                    Thank you for reaching out. Subhash Kumar will review your message shortly.
                   </p>
                 </div>
               ) : (

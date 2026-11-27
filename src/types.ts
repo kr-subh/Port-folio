@@ -47,6 +47,7 @@ export interface DeveloperBio {
   headline: string;
   location: string;
   email: string;
+  phone: string;
   github: string;
   linkedin: string;
   summary: string;

@@ -48,7 +48,7 @@ export const Header: React.FC<HeaderProps> = ({
                 Foundry Ed.
               </span>
             </div>
-            <p className="text-xs font-mono text-iron-light">Saif Ullah Jafri • Full-Stack Developer</p>
+            <p className="text-xs font-mono text-iron-light">Subhash Kumar • Full-Stack Developer</p>
           </div>
         </button>
 
@@ -164,7 +164,7 @@ export const Header: React.FC<HeaderProps> = ({
               onClick={() => handleNavClick('about-section')}
               className="text-left text-iron hover:text-cobalt transition-colors"
             >
-              04. About Saif Ullah Jafri
+              04. About Subhash Kumar
             </button>
             <button
               onClick={() => handleNavClick('opensource-section')}

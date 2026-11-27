@@ -36,8 +36,8 @@ export const PROJECTS: Project[] = [
       { label: 'Sandbox Isolation', value: '100% Cgroup' },
       { label: 'System Uptime', value: '99.9%' }
     ],
-    liveUrl: 'https://github.com/saifullahjafri/coderank',
-    githubUrl: 'https://github.com/saifullahjafri/coderank'
+    liveUrl: 'https://github.com/kr-subh/coderank',
+    githubUrl: 'https://github.com/kr-subh/coderank'
   },
   {
     id: 'campus-event',
@@ -74,7 +74,7 @@ export const PROJECTS: Project[] = [
       { label: 'Approval Speed', value: '3x Faster' },
       { label: 'QR Scan Check-in', value: '< 1.2s' }
     ],
-    liveUrl: 'https://github.com/saifullahjafri/campus-venue-booking',
-    githubUrl: 'https://github.com/saifullahjafri/campus-venue-booking'
+    liveUrl: 'https://github.com/kr-subh/campus-venue-booking',
+    githubUrl: 'https://github.com/kr-subh/campus-venue-booking'
   }
 ];

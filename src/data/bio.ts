@@ -2,13 +2,14 @@ import { DeveloperBio } from '../types';
 
 export const BIO: DeveloperBio = [
   {
-    name: 'Saif Ullah Jafri',
+    name: 'Subhash Kumar',
     title: 'Full-Stack Developer',
     headline: 'Engineering Software with the Precision of Mechanical Letterpress',
     location: 'Open to Worldwide Remote & Onsite Opportunities',
-    email: 'saifullahjafri.dev@gmail.com',
-    github: 'https://github.com/saifullahjafri',
-    linkedin: 'https://linkedin.com/in/saifullahjafri',
+    email: 'subhashhkumarr1116@gmail.com',
+    phone: '+91 8955125916',
+    github: 'https://github.com/kr-subh',
+    linkedin: 'https://www.linkedin.com/in/subhashkumar777/',
     summary:
       'I am a full-stack engineer driven by craftsmanship, mechanical precision, and architectural resilience. Whether building high-concurrency algorithmic arenas like CodeRank, orchestrating institution-wide scheduling systems, or contributing directly to developer platforms like Budibase and Silex, I treat every line of code like a movable metal letter type: deliberate, permanent, and perfectly aligned.',
     philosophy:

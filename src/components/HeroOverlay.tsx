@@ -42,8 +42,8 @@ export const HeroOverlay: React.FC<HeroOverlayProps> = ({
 
             {/* Developer Name */}
             <h1 className="font-serif font-black text-4xl sm:text-5xl lg:text-6xl text-iron tracking-tight leading-[1.08] mb-3">
-              Saif Ullah <br />
-              <span className="letterpress-ink text-cobalt font-display">Jafri</span>
+              Subhash <br />
+              <span className="letterpress-ink text-cobalt font-display">Kumar</span>
             </h1>
 
             {/* Title / Role */}

@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
                   MOTION PRESS
                 </div>
                 <div className="font-mono text-xs text-iron-brass">
-                  Saif Ullah Jafri Foundry Edition
+                  Subhash Kumar Foundry Edition
                 </div>
               </div>
             </div>
@@ -58,15 +58,19 @@ export const Footer: React.FC = () => {
         {/* Legal & Copyright */}
         <div className="pt-8 border-t border-iron-light flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-paper-warm/50 gap-4">
           <div>
-            © {new Date().getFullYear()} Saif Ullah Jafri. All rights reserved. Built with precision.
+            © {new Date().getFullYear()} Subhash Kumar. All rights reserved. Built with precision.
           </div>
           <div className="flex items-center gap-4">
-            <a href="https://github.com/saifullahjafri" target="_blank" rel="noopener noreferrer" className="hover:text-iron-brass transition-colors">
+            <a href="https://github.com/kr-subh" target="_blank" rel="noopener noreferrer" className="hover:text-iron-brass transition-colors">
               GitHub
             </a>
             <span className="text-paper-warm/30">•</span>
-            <a href="https://linkedin.com/in/saifullahjafri" target="_blank" rel="noopener noreferrer" className="hover:text-iron-brass transition-colors">
+            <a href="https://www.linkedin.com/in/subhashkumar777/" target="_blank" rel="noopener noreferrer" className="hover:text-iron-brass transition-colors">
               LinkedIn
+            </a>
+            <span className="text-paper-warm/30">•</span>
+            <a href="tel:+918955125916" className="hover:text-iron-brass transition-colors">
+              +91 8955125916
             </a>
           </div>
         </div>

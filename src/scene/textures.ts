@@ -95,7 +95,7 @@ export function createInkedSheetTexture(): THREE.CanvasTexture {
 
   ctx.font = '600 16px "Space Grotesk", sans-serif';
   ctx.fillStyle = deepCobalt;
-  ctx.fillText('SAIF ULLAH JAFRI  •  FULL-STACK DEVELOPER  •  FOUNDRY EDITION', canvas.width / 2, 130);
+  ctx.fillText('SUBHASH KUMAR  •  FULL-STACK DEVELOPER  •  FOUNDRY EDITION', canvas.width / 2, 130);
 
   ctx.beginPath();
   ctx.moveTo(120, 150);
@@ -329,7 +329,7 @@ export function createPosterTexture(
   // Base Signature
   ctx.fillStyle = textPrimary;
   ctx.font = 'italic 16px "Playfair Display", Georgia, serif';
-  ctx.fillText('Motion Press Foundry  •  Saif Ullah Jafri Collection  •  2024', canvas.width / 2, 1360);
+  ctx.fillText('Motion Press Foundry  •  Subhash Kumar Collection  •  2024', canvas.width / 2, 1360);
 
   const texture = new THREE.CanvasTexture(canvas);
   texture.wrapS = THREE.ClampToEdgeWrapping;
